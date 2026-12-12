@@ -2,6 +2,9 @@
 
 Código-fonte do sintetizador KODA-JUNO-60 em C++/JUCE.
 
+<img width="1990" height="1166" alt="image" src="https://github.com/user-attachments/assets/54335b69-17af-4e80-9bfa-5f507a2f2611" />
+
+
 Versão **0.6.1**, Apple Silicon arm64: barra VT/LOCK/MIDI LEARN/LOCK/CLEAR funcional, além de Portamento, Unison, Delay, Reverb e arpejador. São 113 parâmetros e 120 programas.
 
 - CLEAR restaura o som original do preset atual, apagando os mapeamentos MIDI do preset e preservando os estados de LOCK.
